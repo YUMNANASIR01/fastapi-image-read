@@ -1,9 +1,21 @@
 from fastapi import FastAPI
 from src.routes import analyze
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(
     title="My FastAPI Application",
     description="This is a sample FastAPI application with a custom title and description.",
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:3000",
+        "https://fastapi-image-read-zgwa.vercel.app/"
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 app.include_router(analyze.router)
