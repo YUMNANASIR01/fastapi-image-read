@@ -1,0 +1,18 @@
+[project]
+name = "fastapi-image-read"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "YUMNANASIR01", email = "yumnanasir719@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi[standard]>=0.165.2",
+    "google-genai>=3.9.0",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+    "rich>=15.0.0",
+    "uvicorn>=0.56.0",
+]
